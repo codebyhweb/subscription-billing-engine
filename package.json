@@ -1,0 +1,21 @@
+{
+  "name": "codebyhweb/subscription-billing-node",
+  "version": "1.0.0",
+  "description": "Subscription billing engine: plans, proration, invoicing, dunning, and idempotent webhook handling. Framework-agnostic TypeScript.",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test --test-reporter=spec test/*.test.ts"
+  },
+  "keywords": ["billing", "subscriptions", "proration", "invoicing", "dunning", "webhooks"],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.5.0",
+    "typescript": "^5.5.4"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
